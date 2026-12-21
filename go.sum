@@ -112,8 +112,8 @@ github.com/prometheus/procfs v0.21.1 h1:GljZCt+zSTS+NZq88cyQ1LjZ+RCHp3uVuabBWA5+
 github.com/prometheus/procfs v0.21.1/go.mod h1:aB55Cww9pdSJVHk0hUf0inxWyyjPogFIjmHKYgMKmtY=
 github.com/rogpeppe/go-internal v1.16.0 h1:O9DK+vNMDVGLr2BeZqmpLeMjiMNkuXfcqntWbZV6S5g=
 github.com/rogpeppe/go-internal v1.16.0/go.mod h1:DrUVZyrJU+txYW5/1kwtXQSMFio52ZOxX7yM1VHvnxs=
-github.com/sap/admission-webhook-runtime v0.1.121 h1:AxTHCBDO2xcy5UXa2WafYhiSmfrRWUnejBWVGvw7z+U=
-github.com/sap/admission-webhook-runtime v0.1.121/go.mod h1:cq3sFpU3bPGJuQno1vfBNErPYNIfA2llLJcb8TPrpZ4=
+github.com/sap/admission-webhook-runtime v0.1.122 h1:cLJP3pi64ntdBnjN5fQaIn/JM+CQBlASrdVu1KUwvqQ=
+github.com/sap/admission-webhook-runtime v0.1.122/go.mod h1:+s/etseeND9s4ko5ZihgXSl1mHmwDVJinGfFoZtyEZM=
 github.com/sergi/go-diff v1.4.5 h1:3LvhZn2aCAWagLwIhga3BZiEZ82j5+oQ0vKDwkhjHCI=
 github.com/sergi/go-diff v1.4.5/go.mod h1:A0bzQcvG0E7Rwjx0REVgAGH58e96+X0MeOfepqsbeW4=
 github.com/sethvargo/go-password v0.4.0 h1:eSidVKQw5C7CmTDAtH3RipBTSjdU1ZRxQaynD2GWLVU=
